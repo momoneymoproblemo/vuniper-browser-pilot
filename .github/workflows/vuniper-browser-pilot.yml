@@ -14,7 +14,7 @@ jobs:
           - { route: movies/gems, label: Hidden Gems }
           - { route: shows/new, label: New Shows & Seasons }
           - { route: shows/upcoming, label: Upcoming }
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
       - uses: actions/setup-node@v4
