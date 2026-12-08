@@ -1,0 +1,112 @@
+name: Publish Vuniper Five catalogues
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 2 * * *'
+permissions:
+  contents: write
+concurrency: vuniper-five-publish
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          npm install --no-save --no-package-lock playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Build and validate catalogues
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFile, writeFile } from 'node:fs/promises';
+          import { chromium } from 'playwright';
+          const origin = 'https://vuniper.com';
+          const file = 'vuniper-five-catalogues.json';
+          const lists = [
+            ['movies-now-online', 'movies/web', 'Movies Now Online', 'movie'],
+            ['streaming-soon', 'movies/soon', 'Streaming Soon', 'movie'],
+            ['hidden-gems', 'movies/gems', 'Hidden Gems', 'movie'],
+            ['new-shows-seasons', 'shows/new', 'New Shows & Seasons', 'series'],
+            ['upcoming-shows', 'shows/upcoming', 'Upcoming', 'series'],
+          ];
+          let previous = {};
+          try { previous = JSON.parse(await readFile(file, 'utf8')); }
+          catch (error) { if (error.code !== 'ENOENT') throw error; }
+          const known = new Map(Object.values(previous.catalogs ?? {}).flat().map(item => [item.path, item]));
+          const catalogs = {};
+          const browser = await chromium.launch();
+          try {
+            const page = await browser.newPage({ locale: 'en-US' });
+            const detail = await page.context().newPage();
+            for (const [id, route, label, type] of lists) {
+              console.log('Reading', label);
+              const response = await page.goto(origin + '/' + route, { waitUntil: 'domcontentloaded', timeout: 25000 });
+              assert(response?.ok(), label + ' returned HTTP ' + response?.status());
+              await page.getByRole('heading', { name: label, exact: true }).waitFor();
+              const cookies = page.getByRole('button', { name: 'Allow essential cookies', exact: true });
+              if (await cookies.isVisible()) await cookies.click();
+              const media = route.split('/')[0];
+              const prefix = '/' + media + '/' + (type === 'movie' ? 'm' : 's');
+              const cards = page.locator('a[href^="' + prefix + '"]:visible');
+              const read = () => cards.evaluateAll((links, prefix) => [...new Set(links.map(a => new URL(a.href).pathname).filter(path => path.startsWith(prefix) && /^[a-z0-9]{7}$/.test(path.slice(prefix.length))))], prefix);
+              await cards.first().waitFor();
+              const more = page.getByRole('button', { name: 'Show more', exact: true });
+              const end = page.getByText("You've reached the end of this section.", { exact: true });
+              let paths = await read();
+              const pages = id === 'streaming-soon' ? 5 : 1;
+              for (let step = 0; step < pages && !(await end.isVisible()); step++) {
+                if (!(await more.isVisible())) break;
+                await more.click();
+                await cards.nth(paths.length).or(end).first().waitFor({ timeout: 15000 });
+                const next = await read();
+                assert.deepEqual(next.slice(0, paths.length), paths, label + ' changed order');
+                paths = next;
+              }
+              if (id === 'streaming-soon') assert(await end.isVisible(), 'Streaming Soon pagination incomplete');
+              const entries = new Map();
+              for (const path of paths) {
+                let item = known.get(path);
+                if (!item) {
+                  const result = await detail.goto(origin + path, { waitUntil: 'domcontentloaded', timeout: 25000 });
+                  assert(result?.ok(), path + ' returned HTTP ' + result?.status());
+                  const heading = detail.getByRole('heading', { level: 1 }).first();
+                  await heading.waitFor({ timeout: 15000 });
+                  const imdb = detail.locator('a[href*="imdb.com/title/tt"]').first();
+                  try { await imdb.waitFor({ state: 'attached', timeout: 4000 }); }
+                  catch (error) {
+                    if (error.name !== 'TimeoutError') throw error;
+                    console.warn('No IMDb link for', path);
+                    continue;
+                  }
+                  const imdbId = (await imdb.getAttribute('href'))?.match(/imdb\.com\/title\/(tt\d{7,})/)?.[1];
+                  const name = (await heading.innerText()).trim();
+                  assert(imdbId && name, 'Invalid detail metadata for ' + path);
+                  item = { id: imdbId, type, name, path, poster: 'https://images.metahub.space/poster/medium/' + imdbId + '/img', posterShape: 'poster' };
+                  known.set(path, item);
+                }
+                if (!entries.has(item.id)) entries.set(item.id, item);
+              }
+              assert(entries.size > 0 && entries.size >= paths.length / 2, label + ' has insufficient IMDb matches');
+              catalogs[id] = [...entries.values()];
+              console.log(label, entries.size, '/', paths.length, 'IMDb matches');
+            }
+          } finally {
+            await browser.close();
+          }
+          if (JSON.stringify(catalogs) !== JSON.stringify(previous.catalogs)) {
+            await writeFile(file, JSON.stringify({ updatedAt: new Date().toISOString(), catalogs }, null, 2) + '\n');
+          }
+          JS
+      - name: Publish the verified snapshot
+        run: |
+          git add vuniper-five-catalogues.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Vuniper Five catalogues'
+          git push
