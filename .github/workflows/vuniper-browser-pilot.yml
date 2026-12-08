@@ -1,0 +1,90 @@
+name: Vuniper browser pilot
+on: workflow_dispatch
+permissions: {}
+jobs:
+  catalogue:
+    name: ${{ matrix.label }}
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - { route: movies/web, label: Movies Now Online }
+          - { route: movies/soon, label: Streaming Soon }
+          - { route: movies/gems, label: Hidden Gems }
+          - { route: shows/new, label: New Shows & Seasons }
+          - { route: shows/upcoming, label: Upcoming }
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install a standard Chromium browser
+        run: |
+          npm install --no-save --no-package-lock playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Check catalogue
+        env:
+          VUNIPER_ROUTE: ${{ matrix.route }}
+          VUNIPER_LABEL: ${{ matrix.label }}
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium } from 'playwright';
+
+          const { VUNIPER_ROUTE: route, VUNIPER_LABEL: label } = process.env;
+          const media = route.split('/')[0];
+          const prefix = media === 'shows' ? 's' : 'm';
+          const detailPath = new RegExp(`^/${media}/${prefix}[a-z0-9]{7}$`);
+          const browser = await chromium.launch();
+          try {
+            const page = await browser.newPage();
+            const response = await page.goto(`https://vuniper.com/${route}`, {
+              waitUntil: 'domcontentloaded', timeout: 25000
+            });
+            assert(response?.ok(), `Navigation returned HTTP ${response?.status()}`);
+            await page.getByRole('heading', { name: label, exact: true }).waitFor();
+            const cookies = page.getByRole('button', { name: 'Allow essential cookies', exact: true });
+            if (await cookies.isVisible()) await cookies.click();
+            const cards = page.locator('a[href]').filter({ visible: true });
+            const readList = () => cards.evaluateAll((links, pattern) => {
+              const matcher = new RegExp(pattern);
+              const entries = new Map();
+              for (const link of links) {
+                const path = new URL(link.href).pathname;
+                if (matcher.test(path) && !entries.has(path)) {
+                  entries.set(path, link.getAttribute('aria-label') || link.textContent.trim());
+                }
+              }
+              return [...entries];
+            }, detailPath.source);
+            const more = page.getByRole('button', { name: 'Show more', exact: true });
+            const end = page.getByText("You've reached the end of this section.", { exact: true });
+            await more.or(end).first().waitFor({ timeout: 20000 });
+            let previous = await readList();
+            assert(previous.length > 0, 'No movie links rendered');
+            for (let step = 0; step < (route === 'movies/soon' ? 5 : 1) && !(await end.isVisible()); step++) {
+              const lastPath = previous.at(-1)[0];
+              await more.click({ timeout: 8000 });
+              await page.waitForFunction(({ pattern, lastPath }) => {
+                const matcher = new RegExp(pattern);
+                const paths = [...document.querySelectorAll('a[href]')]
+                  .filter(link => link.getClientRects().length > 0)
+                  .map(link => new URL(link.href).pathname)
+                  .filter(path => matcher.test(path));
+                const unique = [...new Set(paths)];
+                return unique.indexOf(lastPath) >= 0 && unique.at(-1) !== lastPath ||
+                  document.body.innerText.includes("You've reached the end of this section.");
+              }, { pattern: detailPath.source, lastPath }, { timeout: 12000 });
+              const updated = await readList();
+              assert.deepEqual(updated.slice(0, previous.length), previous, 'List order changed during pagination');
+              previous = updated;
+            }
+            const reachedEnd = await end.isVisible();
+            if (route === 'movies/soon') assert(reachedEnd, 'Could not confirm the end of Streaming Soon');
+            console.log(JSON.stringify({ label, count: previous.length, reachedEnd, entries: previous }, null, 2));
+          } finally {
+            await browser.close();
+          }
+          JS
