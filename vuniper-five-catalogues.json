@@ -1,0 +1,1495 @@
+{
+  "updatedAt": "2026-12-08T09:26:27.830Z",
+  "catalogs": {
+    "movies-now-online": [
+      {
+        "id": "tt34890576",
+        "type": "movie",
+        "name": "Clayface",
+        "path": "/movies/mpf6coff",
+        "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt14371256",
+        "type": "movie",
+        "name": "Klara and the Sun",
+        "path": "/movies/m19bfaqs",
+        "poster": "https://images.metahub.space/poster/medium/tt14371256/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt2056785",
+        "type": "movie",
+        "name": "Wildwood",
+        "path": "/movies/m8vludp9",
+        "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt35866986",
+        "type": "movie",
+        "name": "How to Rob a Bank",
+        "path": "/movies/mb14esz3",
+        "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt33451014",
+        "type": "movie",
+        "name": "The Beloved",
+        "path": "/movies/mxtgq1np",
+        "poster": "https://images.metahub.space/poster/medium/tt33451014/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt27733119",
+        "type": "movie",
+        "name": "DreamQuil",
+        "path": "/movies/mu6h8evr",
+        "poster": "https://images.metahub.space/poster/medium/tt27733119/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt34382912",
+        "type": "movie",
+        "name": "The Gallerist",
+        "path": "/movies/mqoxzfxi",
+        "poster": "https://images.metahub.space/poster/medium/tt34382912/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt23130254",
+        "type": "movie",
+        "name": "Long Day's Journey Into Night",
+        "path": "/movies/mwzf5q57",
+        "poster": "https://images.metahub.space/poster/medium/tt23130254/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt16995302",
+        "type": "movie",
+        "name": "The Man with the Bag",
+        "path": "/movies/mse8ohsp",
+        "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt35511966",
+        "type": "movie",
+        "name": "La bola negra",
+        "path": "/movies/mrmdt1cd",
+        "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt27419420",
+        "type": "movie",
+        "name": "Street Fighter",
+        "path": "/movies/mphsskbd",
+        "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt28535715",
+        "type": "movie",
+        "name": "Whalefall",
+        "path": "/movies/mot35d84",
+        "poster": "https://images.metahub.space/poster/medium/tt28535715/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31456607",
+        "type": "movie",
+        "name": "Trust Me, I'm a Doctor",
+        "path": "/movies/m561u863",
+        "poster": "https://images.metahub.space/poster/medium/tt31456607/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36590599",
+        "type": "movie",
+        "name": "The Scout",
+        "path": "/movies/mpdvgxon",
+        "poster": "https://images.metahub.space/poster/medium/tt36590599/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37267166",
+        "type": "movie",
+        "name": "The Hunchback, Soul of Paris",
+        "path": "/movies/m0zusclx",
+        "poster": "https://images.metahub.space/poster/medium/tt37267166/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36413910",
+        "type": "movie",
+        "name": "The Mosquito Bowl",
+        "path": "/movies/mlllquxv",
+        "poster": "https://images.metahub.space/poster/medium/tt36413910/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32213169",
+        "type": "movie",
+        "name": "Way of the Warrior Kid",
+        "path": "/movies/myvmu4lq",
+        "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt45368240",
+        "type": "movie",
+        "name": "You Can See Everything",
+        "path": "/movies/mukpgwcm",
+        "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37510326",
+        "type": "movie",
+        "name": "The Social Reckoning",
+        "path": "/movies/mpoyos4j",
+        "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt9213874",
+        "type": "movie",
+        "name": "Breeder",
+        "path": "/movies/m11y6abb",
+        "poster": "https://images.metahub.space/poster/medium/tt9213874/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt29611136",
+        "type": "movie",
+        "name": "Wicker",
+        "path": "/movies/mpe2n7m4",
+        "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt35410859",
+        "type": "movie",
+        "name": "Fjord",
+        "path": "/movies/m0y7i4as",
+        "poster": "https://images.metahub.space/poster/medium/tt35410859/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38258118",
+        "type": "movie",
+        "name": "Best Pancakes in the County",
+        "path": "/movies/mvoby5ff",
+        "poster": "https://images.metahub.space/poster/medium/tt38258118/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt14413964",
+        "type": "movie",
+        "name": "Steps",
+        "path": "/movies/mn1f9r12",
+        "poster": "https://images.metahub.space/poster/medium/tt14413964/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt40210362",
+        "type": "movie",
+        "name": "The Last Temptation of Becky",
+        "path": "/movies/mpwss6vq",
+        "poster": "https://images.metahub.space/poster/medium/tt40210362/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36298555",
+        "type": "movie",
+        "name": "Bird in Hand",
+        "path": "/movies/metndwif",
+        "poster": "https://images.metahub.space/poster/medium/tt36298555/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt24818230",
+        "type": "movie",
+        "name": "Madden",
+        "path": "/movies/m3s6qb8c",
+        "poster": "https://images.metahub.space/poster/medium/tt24818230/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37020296",
+        "type": "movie",
+        "name": "Gentle Monster",
+        "path": "/movies/mun253ev",
+        "poster": "https://images.metahub.space/poster/medium/tt37020296/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt33764258",
+        "type": "movie",
+        "name": "The Odyssey",
+        "path": "/movies/mgcwioxx",
+        "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt29256561",
+        "type": "movie",
+        "name": "The Beast",
+        "path": "/movies/mmv626z2",
+        "poster": "https://images.metahub.space/poster/medium/tt29256561/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt14129116",
+        "type": "movie",
+        "name": "A Talent for Murder",
+        "path": "/movies/mt7muxwl",
+        "poster": "https://images.metahub.space/poster/medium/tt14129116/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38213251",
+        "type": "movie",
+        "name": "Heartland",
+        "path": "/movies/mguddz3e",
+        "poster": "https://images.metahub.space/poster/medium/tt38213251/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt15095848",
+        "type": "movie",
+        "name": "Being Heumann",
+        "path": "/movies/mx1mfu05",
+        "poster": "https://images.metahub.space/poster/medium/tt15095848/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37675123",
+        "type": "movie",
+        "name": "Allen",
+        "path": "/movies/m459o06z",
+        "poster": "https://images.metahub.space/poster/medium/tt37675123/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36789083",
+        "type": "movie",
+        "name": "Atonement",
+        "path": "/movies/mm1l7ntc",
+        "poster": "https://images.metahub.space/poster/medium/tt36789083/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt39149197",
+        "type": "movie",
+        "name": "Ha-chan, Shake Your Booty!",
+        "path": "/movies/m64bmvvm",
+        "poster": "https://images.metahub.space/poster/medium/tt39149197/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt7526136",
+        "type": "movie",
+        "name": "Heart of the Beast",
+        "path": "/movies/me0n8ail",
+        "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36586020",
+        "type": "movie",
+        "name": "Other Mommy",
+        "path": "/movies/m5nnizcb",
+        "poster": "https://images.metahub.space/poster/medium/tt36586020/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32329539",
+        "type": "movie",
+        "name": "Crawlers",
+        "path": "/movies/mp0szg4o",
+        "poster": "https://images.metahub.space/poster/medium/tt32329539/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt34385184",
+        "type": "movie",
+        "name": "Misty Green",
+        "path": "/movies/mvwg71hs",
+        "poster": "https://images.metahub.space/poster/medium/tt34385184/img",
+        "posterShape": "poster"
+      }
+    ],
+    "streaming-soon": [
+      {
+        "id": "tt37593192",
+        "type": "movie",
+        "name": "Bad Day",
+        "path": "/movies/m3w2jz7a",
+        "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt27672817",
+        "type": "movie",
+        "name": "In Waves",
+        "path": "/movies/mw8uxa81",
+        "poster": "https://images.metahub.space/poster/medium/tt27672817/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt13460398",
+        "type": "movie",
+        "name": "Fixation",
+        "path": "/movies/mb3nipsc",
+        "poster": "https://images.metahub.space/poster/medium/tt13460398/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt13652154",
+        "type": "movie",
+        "name": "Mouse",
+        "path": "/movies/m6x4h0u3",
+        "poster": "https://images.metahub.space/poster/medium/tt13652154/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt34374553",
+        "type": "movie",
+        "name": "Victorian Psycho",
+        "path": "/movies/ms8jzigk",
+        "poster": "https://images.metahub.space/poster/medium/tt34374553/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38807532",
+        "type": "movie",
+        "name": "Batman Knightfall Part 2: Knightquest",
+        "path": "/movies/m1jj9hjc",
+        "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt17055444",
+        "type": "movie",
+        "name": "Hershey",
+        "path": "/movies/m20dxug5",
+        "poster": "https://images.metahub.space/poster/medium/tt17055444/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt11995650",
+        "type": "movie",
+        "name": "I Play Rocky",
+        "path": "/movies/m8x39brc",
+        "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38884617",
+        "type": "movie",
+        "name": "Give Me Some Sugah",
+        "path": "/movies/mm1cxpib",
+        "poster": "https://images.metahub.space/poster/medium/tt38884617/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt18270542",
+        "type": "movie",
+        "name": "Ray Gunn",
+        "path": "/movies/mxx15v1j",
+        "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt35675558",
+        "type": "movie",
+        "name": "The Alice Paradox",
+        "path": "/movies/m24c3ush",
+        "poster": "https://images.metahub.space/poster/medium/tt35675558/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32637236",
+        "type": "movie",
+        "name": "After the Silence",
+        "path": "/movies/mb5xevv8",
+        "poster": "https://images.metahub.space/poster/medium/tt32637236/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt30057115",
+        "type": "movie",
+        "name": "Killing Castro",
+        "path": "/movies/myyuhc1p",
+        "poster": "https://images.metahub.space/poster/medium/tt30057115/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt34385689",
+        "type": "movie",
+        "name": "Paper Tiger",
+        "path": "/movies/mexahmg6",
+        "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31179962",
+        "type": "movie",
+        "name": "Jimmy",
+        "path": "/movies/manne87b",
+        "poster": "https://images.metahub.space/poster/medium/tt31179962/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36408401",
+        "type": "movie",
+        "name": "The Further Mis-Adventures of Cliff Booth",
+        "path": "/movies/mr26pa74",
+        "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32558705",
+        "type": "movie",
+        "name": "The Hunger Games: Sunrise on the Reaping",
+        "path": "/movies/mvwsdgou",
+        "poster": "https://images.metahub.space/poster/medium/tt32558705/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38773219",
+        "type": "movie",
+        "name": "Ebenezer: A Christmas Carol",
+        "path": "/movies/mn9tz8h1",
+        "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31450459",
+        "type": "movie",
+        "name": "Digger",
+        "path": "/movies/mvvszant",
+        "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt34966140",
+        "type": "movie",
+        "name": "Focker In-Law",
+        "path": "/movies/mz3leffs",
+        "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt15768836",
+        "type": "movie",
+        "name": "The Caged",
+        "path": "/movies/mo0rx9p1",
+        "poster": "https://images.metahub.space/poster/medium/tt15768836/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37967547",
+        "type": "movie",
+        "name": "Ink",
+        "path": "/movies/m7wi5mci",
+        "poster": "https://images.metahub.space/poster/medium/tt37967547/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt12525406",
+        "type": "movie",
+        "name": "The Fox",
+        "path": "/movies/mnojwxot",
+        "poster": "https://images.metahub.space/poster/medium/tt12525406/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt39368498",
+        "type": "movie",
+        "name": "American Dollhouse",
+        "path": "/movies/m6uzx40h",
+        "poster": "https://images.metahub.space/poster/medium/tt39368498/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt12455636",
+        "type": "movie",
+        "name": "The Take",
+        "path": "/movies/mat5s16i",
+        "poster": "https://images.metahub.space/poster/medium/tt12455636/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt0472429",
+        "type": "movie",
+        "name": "Voltron",
+        "path": "/movies/mnfokgt8",
+        "poster": "https://images.metahub.space/poster/medium/tt0472429/img",
+        "posterShape": "poster"
+      }
+    ],
+    "hidden-gems": [
+      {
+        "id": "tt32269489",
+        "type": "movie",
+        "name": "Rough Draft",
+        "path": "/movies/m4a7ee86",
+        "poster": "https://images.metahub.space/poster/medium/tt32269489/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt40657922",
+        "type": "movie",
+        "name": "Omega",
+        "path": "/movies/mxfnseq4",
+        "poster": "https://images.metahub.space/poster/medium/tt40657922/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt27808561",
+        "type": "movie",
+        "name": "The Designer",
+        "path": "/movies/mefhe4mc",
+        "poster": "https://images.metahub.space/poster/medium/tt27808561/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt34691287",
+        "type": "movie",
+        "name": "In a Holidaze",
+        "path": "/movies/mnt651g8",
+        "poster": "https://images.metahub.space/poster/medium/tt34691287/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt33035778",
+        "type": "movie",
+        "name": "Perfectly Imperfect",
+        "path": "/movies/mxg15ypz",
+        "poster": "https://images.metahub.space/poster/medium/tt33035778/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt14538056",
+        "type": "movie",
+        "name": "The Night Driver",
+        "path": "/movies/mrtk36tf",
+        "poster": "https://images.metahub.space/poster/medium/tt14538056/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt20564678",
+        "type": "movie",
+        "name": "Landship",
+        "path": "/movies/mdai299b",
+        "poster": "https://images.metahub.space/poster/medium/tt20564678/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt42588704",
+        "type": "movie",
+        "name": "Christmas at the Kringles",
+        "path": "/movies/mbph7gnm",
+        "poster": "https://images.metahub.space/poster/medium/tt42588704/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt42643242",
+        "type": "movie",
+        "name": "The Influencer Project",
+        "path": "/movies/m6z0fm7n",
+        "poster": "https://images.metahub.space/poster/medium/tt42643242/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36823912",
+        "type": "movie",
+        "name": "The Child",
+        "path": "/movies/midqup4s",
+        "poster": "https://images.metahub.space/poster/medium/tt36823912/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36867663",
+        "type": "movie",
+        "name": "Big Girls Don't Cry",
+        "path": "/movies/m8f3vjdk",
+        "poster": "https://images.metahub.space/poster/medium/tt36867663/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt39316936",
+        "type": "movie",
+        "name": "Clashing Through the Snow",
+        "path": "/movies/mb5rimva",
+        "poster": "https://images.metahub.space/poster/medium/tt39316936/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt40311603",
+        "type": "movie",
+        "name": "Ghosts: The Possession of Button House",
+        "path": "/movies/mbnm5shm",
+        "poster": "https://images.metahub.space/poster/medium/tt40311603/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt18351090",
+        "type": "movie",
+        "name": "Perfect Liars",
+        "path": "/movies/mrpx8ift",
+        "poster": "https://images.metahub.space/poster/medium/tt18351090/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36303063",
+        "type": "movie",
+        "name": "Unbearable Christmas",
+        "path": "/movies/m4dcoma1",
+        "poster": "https://images.metahub.space/poster/medium/tt36303063/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt22755524",
+        "type": "movie",
+        "name": "Transplant",
+        "path": "/movies/m4e4iqu1",
+        "poster": "https://images.metahub.space/poster/medium/tt22755524/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt6611324",
+        "type": "movie",
+        "name": "Guarding Stars",
+        "path": "/movies/mefvf71u",
+        "poster": "https://images.metahub.space/poster/medium/tt6611324/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt34570050",
+        "type": "movie",
+        "name": "Long Haired Businessmen",
+        "path": "/movies/m2topj2d",
+        "poster": "https://images.metahub.space/poster/medium/tt34570050/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt29870331",
+        "type": "movie",
+        "name": "Appofeniacs",
+        "path": "/movies/meg0x9vl",
+        "poster": "https://images.metahub.space/poster/medium/tt29870331/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt5578062",
+        "type": "movie",
+        "name": "Once Upon a Time in Texas",
+        "path": "/movies/mp8z8m36",
+        "poster": "https://images.metahub.space/poster/medium/tt5578062/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37263549",
+        "type": "movie",
+        "name": "Take Me Home",
+        "path": "/movies/mp1mun2b",
+        "poster": "https://images.metahub.space/poster/medium/tt37263549/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt34798706",
+        "type": "movie",
+        "name": "Extra Geography",
+        "path": "/movies/myi6jc21",
+        "poster": "https://images.metahub.space/poster/medium/tt34798706/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt10643344",
+        "type": "movie",
+        "name": "Deadbolt",
+        "path": "/movies/mp3q6dup",
+        "poster": "https://images.metahub.space/poster/medium/tt10643344/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt35856133",
+        "type": "movie",
+        "name": "The Battle of Gaulle: Liberty",
+        "path": "/movies/m5mem555",
+        "poster": "https://images.metahub.space/poster/medium/tt35856133/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt46082332",
+        "type": "movie",
+        "name": "Confession",
+        "path": "/movies/mi562rso",
+        "poster": "https://images.metahub.space/poster/medium/tt46082332/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31145438",
+        "type": "movie",
+        "name": "The Floaters",
+        "path": "/movies/m7xuchw7",
+        "poster": "https://images.metahub.space/poster/medium/tt31145438/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32752251",
+        "type": "movie",
+        "name": "Falling",
+        "path": "/movies/mp4ti18v",
+        "poster": "https://images.metahub.space/poster/medium/tt32752251/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt39453578",
+        "type": "movie",
+        "name": "The Good Lawyer",
+        "path": "/movies/mxm7s0jo",
+        "poster": "https://images.metahub.space/poster/medium/tt39453578/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36870725",
+        "type": "movie",
+        "name": "Terrestrial",
+        "path": "/movies/m997538f",
+        "poster": "https://images.metahub.space/poster/medium/tt36870725/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37694048",
+        "type": "movie",
+        "name": "New Group",
+        "path": "/movies/mrfcbued",
+        "poster": "https://images.metahub.space/poster/medium/tt37694048/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt19499670",
+        "type": "movie",
+        "name": "Merry Christmas Aubrey Flint",
+        "path": "/movies/mwiubdty",
+        "poster": "https://images.metahub.space/poster/medium/tt19499670/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt39219651",
+        "type": "movie",
+        "name": "The 12 Dates of Christmas",
+        "path": "/movies/m4xzs1yj",
+        "poster": "https://images.metahub.space/poster/medium/tt39219651/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt27541205",
+        "type": "movie",
+        "name": "Queen at Sea",
+        "path": "/movies/m6dhbvzx",
+        "poster": "https://images.metahub.space/poster/medium/tt27541205/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt27739255",
+        "type": "movie",
+        "name": "Charlie Harper",
+        "path": "/movies/mm1qkf3a",
+        "poster": "https://images.metahub.space/poster/medium/tt27739255/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt13173962",
+        "type": "movie",
+        "name": "Orion",
+        "path": "/movies/mvgazp1z",
+        "poster": "https://images.metahub.space/poster/medium/tt13173962/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt18398986",
+        "type": "movie",
+        "name": "Without Blood",
+        "path": "/movies/m4wrysnl",
+        "poster": "https://images.metahub.space/poster/medium/tt18398986/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt30850718",
+        "type": "movie",
+        "name": "April X",
+        "path": "/movies/m08yodhx",
+        "poster": "https://images.metahub.space/poster/medium/tt30850718/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt10377864",
+        "type": "movie",
+        "name": "Beware Boiúna",
+        "path": "/movies/mq6tasmb",
+        "poster": "https://images.metahub.space/poster/medium/tt10377864/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38793125",
+        "type": "movie",
+        "name": "Collision Course",
+        "path": "/movies/mrz67hfi",
+        "poster": "https://images.metahub.space/poster/medium/tt38793125/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37522541",
+        "type": "movie",
+        "name": "Apocalypse Z: New World",
+        "path": "/movies/mdve5dat",
+        "poster": "https://images.metahub.space/poster/medium/tt37522541/img",
+        "posterShape": "poster"
+      }
+    ],
+    "new-shows-seasons": [
+      {
+        "id": "tt11691774",
+        "type": "series",
+        "name": "Only Murders in the Building",
+        "path": "/shows/s5s3ekpj",
+        "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt4276618",
+        "type": "series",
+        "name": "Strike",
+        "path": "/shows/sq37b61m",
+        "poster": "https://images.metahub.space/poster/medium/tt4276618/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt14379784",
+        "type": "series",
+        "name": "The Devil's Hour",
+        "path": "/shows/sxvsx3ov",
+        "poster": "https://images.metahub.space/poster/medium/tt14379784/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36475261",
+        "type": "series",
+        "name": "Pride and Prejudice",
+        "path": "/shows/sa0hr4yj",
+        "poster": "https://images.metahub.space/poster/medium/tt36475261/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt15203646",
+        "type": "series",
+        "name": "Bad Monkey",
+        "path": "/shows/sapj6l8u",
+        "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37433759",
+        "type": "series",
+        "name": "Trinity",
+        "path": "/shows/s3dlut13",
+        "poster": "https://images.metahub.space/poster/medium/tt37433759/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt0206512",
+        "type": "series",
+        "name": "SpongeBob SquarePants",
+        "path": "/shows/s54a9886",
+        "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt11218290",
+        "type": "series",
+        "name": "Sweetpea",
+        "path": "/shows/sunc235f",
+        "poster": "https://images.metahub.space/poster/medium/tt11218290/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt43613803",
+        "type": "series",
+        "name": "Fool Night",
+        "path": "/shows/s636sboh",
+        "poster": "https://images.metahub.space/poster/medium/tt43613803/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31038430",
+        "type": "series",
+        "name": "The Hunting Wives",
+        "path": "/shows/shhevdfp",
+        "poster": "https://images.metahub.space/poster/medium/tt31038430/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt18224594",
+        "type": "series",
+        "name": "Blade Runner 2099",
+        "path": "/shows/s3c59u7b",
+        "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt12324366",
+        "type": "series",
+        "name": "Percy Jackson and the Olympians",
+        "path": "/shows/s26ebh4y",
+        "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt11041332",
+        "type": "series",
+        "name": "Yellowjackets",
+        "path": "/shows/s42wz7ul",
+        "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36786185",
+        "type": "series",
+        "name": "The Altruists",
+        "path": "/shows/sh0tqedo",
+        "poster": "https://images.metahub.space/poster/medium/tt36786185/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt5622316",
+        "type": "series",
+        "name": "The Chosen",
+        "path": "/shows/sqxf28ft",
+        "poster": "https://images.metahub.space/poster/medium/tt5622316/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36329495",
+        "type": "series",
+        "name": "Honey",
+        "path": "/shows/sjj41155",
+        "poster": "https://images.metahub.space/poster/medium/tt36329495/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32375763",
+        "type": "series",
+        "name": "12 12 12",
+        "path": "/shows/s395fpnh",
+        "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31842126",
+        "type": "series",
+        "name": "The Good Daughter",
+        "path": "/shows/sizhgi0f",
+        "poster": "https://images.metahub.space/poster/medium/tt31842126/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt2396135",
+        "type": "series",
+        "name": "Shetland",
+        "path": "/shows/spk805fv",
+        "poster": "https://images.metahub.space/poster/medium/tt2396135/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt7631058",
+        "type": "series",
+        "name": "The Lord of the Rings: The Rings of Power",
+        "path": "/shows/spjgxgou",
+        "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt10946316",
+        "type": "series",
+        "name": "The Institute",
+        "path": "/shows/s6k8d7ms",
+        "poster": "https://images.metahub.space/poster/medium/tt10946316/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt33246591",
+        "type": "series",
+        "name": "The Assassin",
+        "path": "/shows/ss3wig9h",
+        "poster": "https://images.metahub.space/poster/medium/tt33246591/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt27995113",
+        "type": "series",
+        "name": "Black Doves",
+        "path": "/shows/s99t30pu",
+        "poster": "https://images.metahub.space/poster/medium/tt27995113/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31710249",
+        "type": "series",
+        "name": "Stick",
+        "path": "/shows/sr6u807f",
+        "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36153709",
+        "type": "series",
+        "name": "The Fall and Rise of Reggie Dinkins",
+        "path": "/shows/s9p3uzzw",
+        "poster": "https://images.metahub.space/poster/medium/tt36153709/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt21433690",
+        "type": "series",
+        "name": "St. Denis Medical",
+        "path": "/shows/sp0gxg3u",
+        "poster": "https://images.metahub.space/poster/medium/tt21433690/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt4406178",
+        "type": "series",
+        "name": "The Gilded Age",
+        "path": "/shows/sue060xn",
+        "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36458668",
+        "type": "series",
+        "name": "Dead-End Job",
+        "path": "/shows/srodfyil",
+        "poster": "https://images.metahub.space/poster/medium/tt36458668/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt33043892",
+        "type": "series",
+        "name": "Dexter: Resurrection",
+        "path": "/shows/sejscoh2",
+        "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt26598805",
+        "type": "series",
+        "name": "Nocturne",
+        "path": "/shows/st7k3tl4",
+        "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt11379026",
+        "type": "series",
+        "name": "Ghosts",
+        "path": "/shows/s7wxf0b3",
+        "poster": "https://images.metahub.space/poster/medium/tt11379026/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31438328",
+        "type": "series",
+        "name": "This City Is Ours",
+        "path": "/shows/sa0qyjxg",
+        "poster": "https://images.metahub.space/poster/medium/tt31438328/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt2531336",
+        "type": "series",
+        "name": "Lupin",
+        "path": "/shows/s1l7tkat",
+        "poster": "https://images.metahub.space/poster/medium/tt2531336/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt26933824",
+        "type": "series",
+        "name": "Nobody Wants This",
+        "path": "/shows/snc3nviu",
+        "poster": "https://images.metahub.space/poster/medium/tt26933824/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32063263",
+        "type": "series",
+        "name": "The Forsytes",
+        "path": "/shows/s7l9khhl",
+        "poster": "https://images.metahub.space/poster/medium/tt32063263/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt11743610",
+        "type": "series",
+        "name": "The Terminal List",
+        "path": "/shows/sce43ot5",
+        "poster": "https://images.metahub.space/poster/medium/tt11743610/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt21952924",
+        "type": "series",
+        "name": "Phony",
+        "path": "/shows/supbkf6x",
+        "poster": "https://images.metahub.space/poster/medium/tt21952924/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt12590266",
+        "type": "series",
+        "name": "Cyberpunk: Edgerunners",
+        "path": "/shows/sa66f9c4",
+        "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt16358384",
+        "type": "series",
+        "name": "Tulsa King",
+        "path": "/shows/s3ntfx85",
+        "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt6151526",
+        "type": "series",
+        "name": "The Rainmaker",
+        "path": "/shows/sx1s4n0d",
+        "poster": "https://images.metahub.space/poster/medium/tt6151526/img",
+        "posterShape": "poster"
+      }
+    ],
+    "upcoming-shows": [
+      {
+        "id": "tt31614143",
+        "type": "series",
+        "name": "The Murder of JonBenét Ramsey",
+        "path": "/shows/sgm1r2ls",
+        "poster": "https://images.metahub.space/poster/medium/tt31614143/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt40476444",
+        "type": "series",
+        "name": "Garfield",
+        "path": "/shows/stha5s6a",
+        "poster": "https://images.metahub.space/poster/medium/tt40476444/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt44230388",
+        "type": "series",
+        "name": "Sunshine Girls",
+        "path": "/shows/sdxvz2xm",
+        "poster": "https://images.metahub.space/poster/medium/tt44230388/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36881756",
+        "type": "series",
+        "name": "Ted: The Animated Series",
+        "path": "/shows/s7crx9yl",
+        "poster": "https://images.metahub.space/poster/medium/tt36881756/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37196475",
+        "type": "series",
+        "name": "Frisco King",
+        "path": "/shows/stibf1l1",
+        "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt8962124",
+        "type": "series",
+        "name": "Emily in Paris",
+        "path": "/shows/suqz6l8g",
+        "poster": "https://images.metahub.space/poster/medium/tt8962124/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt13918446",
+        "type": "series",
+        "name": "Harry Potter",
+        "path": "/shows/si0au9u8",
+        "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt15428778",
+        "type": "series",
+        "name": "Anne Rice's Mayfair Witches",
+        "path": "/shows/s38ukzz0",
+        "poster": "https://images.metahub.space/poster/medium/tt15428778/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt43630561",
+        "type": "series",
+        "name": "The Day",
+        "path": "/shows/s1j3e3w9",
+        "poster": "https://images.metahub.space/poster/medium/tt43630561/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt22091076",
+        "type": "series",
+        "name": "High Potential",
+        "path": "/shows/shscaoxr",
+        "poster": "https://images.metahub.space/poster/medium/tt22091076/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31556734",
+        "type": "series",
+        "name": "Baywatch",
+        "path": "/shows/s1opin8a",
+        "poster": "https://images.metahub.space/poster/medium/tt31556734/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt7587890",
+        "type": "series",
+        "name": "The Rookie",
+        "path": "/shows/s55pwaa4",
+        "poster": "https://images.metahub.space/poster/medium/tt7587890/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31614348",
+        "type": "series",
+        "name": "Shifting Gears",
+        "path": "/shows/sovf0bad",
+        "poster": "https://images.metahub.space/poster/medium/tt31614348/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt27493572",
+        "type": "series",
+        "name": "Criminal",
+        "path": "/shows/s7lgars0",
+        "poster": "https://images.metahub.space/poster/medium/tt27493572/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt33270279",
+        "type": "series",
+        "name": "The Spot",
+        "path": "/shows/sbgam53l",
+        "poster": "https://images.metahub.space/poster/medium/tt33270279/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt16027074",
+        "type": "series",
+        "name": "Your Friendly Neighborhood Spider-Man",
+        "path": "/shows/s2pzgiuj",
+        "poster": "https://images.metahub.space/poster/medium/tt16027074/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt13016388",
+        "type": "series",
+        "name": "3 Body Problem",
+        "path": "/shows/siyw8mh9",
+        "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt11712058",
+        "type": "series",
+        "name": "Mayor of Kingstown",
+        "path": "/shows/se2pe1w8",
+        "poster": "https://images.metahub.space/poster/medium/tt11712058/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt13309742",
+        "type": "series",
+        "name": "Blue Eye Samurai",
+        "path": "/shows/swkr37k1",
+        "poster": "https://images.metahub.space/poster/medium/tt13309742/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt13622776",
+        "type": "series",
+        "name": "Ahsoka",
+        "path": "/shows/s0c9hcyb",
+        "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36048621",
+        "type": "series",
+        "name": "Bloodaxe",
+        "path": "/shows/ss0i105r",
+        "poster": "https://images.metahub.space/poster/medium/tt36048621/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt26591147",
+        "type": "series",
+        "name": "Matlock",
+        "path": "/shows/sjpkwtxa",
+        "poster": "https://images.metahub.space/poster/medium/tt26591147/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31512174",
+        "type": "series",
+        "name": "Neuromancer",
+        "path": "/shows/sytsqo3t",
+        "poster": "https://images.metahub.space/poster/medium/tt31512174/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt28093628",
+        "type": "series",
+        "name": "Common Side Effects",
+        "path": "/shows/suce7gbc",
+        "poster": "https://images.metahub.space/poster/medium/tt28093628/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt35707374",
+        "type": "series",
+        "name": "Memory of a Killer",
+        "path": "/shows/s7i4o54q",
+        "poster": "https://images.metahub.space/poster/medium/tt35707374/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt12408718",
+        "type": "series",
+        "name": "Murder in a Small Town",
+        "path": "/shows/s34gkkzz",
+        "poster": "https://images.metahub.space/poster/medium/tt12408718/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36939928",
+        "type": "series",
+        "name": "Barbershop",
+        "path": "/shows/s2wwy0ic",
+        "poster": "https://images.metahub.space/poster/medium/tt36939928/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt6741278",
+        "type": "series",
+        "name": "Invincible",
+        "path": "/shows/s3677b23",
+        "poster": "https://images.metahub.space/poster/medium/tt6741278/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt23488694",
+        "type": "series",
+        "name": "Overcompensating",
+        "path": "/shows/so73h2zq",
+        "poster": "https://images.metahub.space/poster/medium/tt23488694/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt17677860",
+        "type": "series",
+        "name": "Presumed Innocent",
+        "path": "/shows/sbkcb7yn",
+        "poster": "https://images.metahub.space/poster/medium/tt17677860/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt33041431",
+        "type": "series",
+        "name": "Vought Rising",
+        "path": "/shows/saknv24m",
+        "poster": "https://images.metahub.space/poster/medium/tt33041431/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt26453092",
+        "type": "series",
+        "name": "The Mighty Nein",
+        "path": "/shows/sd319c6u",
+        "poster": "https://images.metahub.space/poster/medium/tt26453092/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt30292738",
+        "type": "series",
+        "name": "Kennedy",
+        "path": "/shows/sxpiawzv",
+        "poster": "https://images.metahub.space/poster/medium/tt30292738/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt33546863",
+        "type": "series",
+        "name": "Off Campus",
+        "path": "/shows/s3g4ohx4",
+        "poster": "https://images.metahub.space/poster/medium/tt33546863/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt35854736",
+        "type": "series",
+        "name": "Avatar: Seven Havens",
+        "path": "/shows/sd7jeb21",
+        "poster": "https://images.metahub.space/poster/medium/tt35854736/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt26426076",
+        "type": "series",
+        "name": "Geek Girl",
+        "path": "/shows/s324gc2w",
+        "poster": "https://images.metahub.space/poster/medium/tt26426076/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38938112",
+        "type": "series",
+        "name": "Death Stranding: Isolations",
+        "path": "/shows/stkxyjxk",
+        "poster": "https://images.metahub.space/poster/medium/tt38938112/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt14688458",
+        "type": "series",
+        "name": "Silo",
+        "path": "/shows/sp9yktse",
+        "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt27304258",
+        "type": "series",
+        "name": "The Savant",
+        "path": "/shows/sysd8uhu",
+        "poster": "https://images.metahub.space/poster/medium/tt27304258/img",
+        "posterShape": "poster"
+      }
+    ]
+  }
+}
