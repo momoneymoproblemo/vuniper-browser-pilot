@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:26:27.830Z",
+  "updatedAt": "2026-12-09T15:24:02.630Z",
   "catalogs": {
     "movies-now-online": [
       {
@@ -80,6 +80,14 @@
         "name": "La bola negra",
         "path": "/movies/mrmdt1cd",
         "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt34430279",
+        "type": "movie",
+        "name": "The Travel Companion",
+        "path": "/movies/mzhbwnb2",
+        "poster": "https://images.metahub.space/poster/medium/tt34430279/img",
         "posterShape": "poster"
       },
       {
@@ -313,14 +321,6 @@
         "path": "/movies/mp0szg4o",
         "poster": "https://images.metahub.space/poster/medium/tt32329539/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt34385184",
-        "type": "movie",
-        "name": "Misty Green",
-        "path": "/movies/mvwg71hs",
-        "poster": "https://images.metahub.space/poster/medium/tt34385184/img",
-        "posterShape": "poster"
       }
     ],
     "streaming-soon": [
@@ -354,6 +354,14 @@
         "name": "Mouse",
         "path": "/movies/m6x4h0u3",
         "poster": "https://images.metahub.space/poster/medium/tt13652154/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36482679",
+        "type": "movie",
+        "name": "The Only Living Pickpocket in New York",
+        "path": "/movies/m9onr04s",
+        "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
         "posterShape": "poster"
       },
       {
@@ -429,11 +437,27 @@
         "posterShape": "poster"
       },
       {
+        "id": "tt2321555",
+        "type": "movie",
+        "name": "The Cat in the Hat",
+        "path": "/movies/mgnnc6ic",
+        "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt34385689",
         "type": "movie",
         "name": "Paper Tiger",
         "path": "/movies/mexahmg6",
         "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38058097",
+        "type": "movie",
+        "name": "Club Kid",
+        "path": "/movies/m9rj1k1t",
+        "poster": "https://images.metahub.space/poster/medium/tt38058097/img",
         "posterShape": "poster"
       },
       {
@@ -525,6 +549,22 @@
         "posterShape": "poster"
       },
       {
+        "id": "tt34346117",
+        "type": "movie",
+        "name": "Painter",
+        "path": "/movies/mw5r6v9f",
+        "poster": "https://images.metahub.space/poster/medium/tt34346117/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37340919",
+        "type": "movie",
+        "name": "Imposters",
+        "path": "/movies/mit9mera",
+        "poster": "https://images.metahub.space/poster/medium/tt37340919/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt0472429",
         "type": "movie",
         "name": "Voltron",
@@ -534,6 +574,14 @@
       }
     ],
     "hidden-gems": [
+      {
+        "id": "tt10098420",
+        "type": "movie",
+        "name": "Drummer Boy",
+        "path": "/movies/mg39jf93",
+        "poster": "https://images.metahub.space/poster/medium/tt10098420/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt32269489",
         "type": "movie",
@@ -844,14 +892,6 @@
         "name": "Collision Course",
         "path": "/movies/mrz67hfi",
         "poster": "https://images.metahub.space/poster/medium/tt38793125/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt37522541",
-        "type": "movie",
-        "name": "Apocalypse Z: New World",
-        "path": "/movies/mdve5dat",
-        "poster": "https://images.metahub.space/poster/medium/tt37522541/img",
         "posterShape": "poster"
       }
     ],
@@ -1280,6 +1320,14 @@
         "name": "Shifting Gears",
         "path": "/shows/sovf0bad",
         "poster": "https://images.metahub.space/poster/medium/tt31614348/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38040644",
+        "type": "series",
+        "name": "Hirayasumi",
+        "path": "/shows/s8qsctdx",
+        "poster": "https://images.metahub.space/poster/medium/tt38040644/img",
         "posterShape": "poster"
       },
       {
