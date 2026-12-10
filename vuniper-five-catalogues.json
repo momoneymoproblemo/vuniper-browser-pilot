@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:24:02.630Z",
+  "updatedAt": "2026-12-10T17:14:05.854Z",
   "catalogs": {
     "movies-now-online": [
       {
@@ -469,6 +469,14 @@
         "posterShape": "poster"
       },
       {
+        "id": "tt37371373",
+        "type": "movie",
+        "name": "The Vile",
+        "path": "/movies/mj0jybli",
+        "poster": "https://images.metahub.space/poster/medium/tt37371373/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt36408401",
         "type": "movie",
         "name": "The Further Mis-Adventures of Cliff Booth",
@@ -562,6 +570,14 @@
         "name": "Imposters",
         "path": "/movies/mit9mera",
         "poster": "https://images.metahub.space/poster/medium/tt37340919/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36958269",
+        "type": "movie",
+        "name": "Fight for '84",
+        "path": "/movies/mklk0d9m",
+        "poster": "https://images.metahub.space/poster/medium/tt36958269/img",
         "posterShape": "poster"
       },
       {
@@ -897,6 +913,14 @@
     ],
     "new-shows-seasons": [
       {
+        "id": "tt31614143",
+        "type": "series",
+        "name": "The Murder of JonBenét Ramsey",
+        "path": "/shows/sgm1r2ls",
+        "poster": "https://images.metahub.space/poster/medium/tt31614143/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt11691774",
         "type": "series",
         "name": "Only Murders in the Building",
@@ -1207,25 +1231,9 @@
         "path": "/shows/s3ntfx85",
         "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt6151526",
-        "type": "series",
-        "name": "The Rainmaker",
-        "path": "/shows/sx1s4n0d",
-        "poster": "https://images.metahub.space/poster/medium/tt6151526/img",
-        "posterShape": "poster"
       }
     ],
     "upcoming-shows": [
-      {
-        "id": "tt31614143",
-        "type": "series",
-        "name": "The Murder of JonBenét Ramsey",
-        "path": "/shows/sgm1r2ls",
-        "poster": "https://images.metahub.space/poster/medium/tt31614143/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt40476444",
         "type": "series",
@@ -1320,6 +1328,14 @@
         "name": "Shifting Gears",
         "path": "/shows/sovf0bad",
         "poster": "https://images.metahub.space/poster/medium/tt31614348/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38556610",
+        "type": "series",
+        "name": "Poser",
+        "path": "/shows/s038a9jn",
+        "poster": "https://images.metahub.space/poster/medium/tt38556610/img",
         "posterShape": "poster"
       },
       {
