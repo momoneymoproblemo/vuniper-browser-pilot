@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-10T17:14:05.854Z",
+  "updatedAt": "2026-12-11T18:37:37.303Z",
   "catalogs": {
     "movies-now-online": [
+      {
+        "id": "tt37593192",
+        "type": "movie",
+        "name": "Bad Day",
+        "path": "/movies/m3w2jz7a",
+        "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt27672817",
+        "type": "movie",
+        "name": "In Waves",
+        "path": "/movies/mw8uxa81",
+        "poster": "https://images.metahub.space/poster/medium/tt27672817/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt34890576",
         "type": "movie",
@@ -305,49 +321,9 @@
         "path": "/movies/me0n8ail",
         "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt36586020",
-        "type": "movie",
-        "name": "Other Mommy",
-        "path": "/movies/m5nnizcb",
-        "poster": "https://images.metahub.space/poster/medium/tt36586020/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt32329539",
-        "type": "movie",
-        "name": "Crawlers",
-        "path": "/movies/mp0szg4o",
-        "poster": "https://images.metahub.space/poster/medium/tt32329539/img",
-        "posterShape": "poster"
       }
     ],
     "streaming-soon": [
-      {
-        "id": "tt37593192",
-        "type": "movie",
-        "name": "Bad Day",
-        "path": "/movies/m3w2jz7a",
-        "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt27672817",
-        "type": "movie",
-        "name": "In Waves",
-        "path": "/movies/mw8uxa81",
-        "poster": "https://images.metahub.space/poster/medium/tt27672817/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt13460398",
-        "type": "movie",
-        "name": "Fixation",
-        "path": "/movies/mb3nipsc",
-        "poster": "https://images.metahub.space/poster/medium/tt13460398/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt13652154",
         "type": "movie",
@@ -485,6 +461,14 @@
         "posterShape": "poster"
       },
       {
+        "id": "tt35233952",
+        "type": "movie",
+        "name": "Grotesqqque",
+        "path": "/movies/m775vyrc",
+        "poster": "https://images.metahub.space/poster/medium/tt35233952/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt32558705",
         "type": "movie",
         "name": "The Hunger Games: Sunrise on the Reaping",
@@ -514,6 +498,14 @@
         "name": "Focker In-Law",
         "path": "/movies/mz3leffs",
         "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32221490",
+        "type": "movie",
+        "name": "Blockhead",
+        "path": "/movies/mryv4cls",
+        "poster": "https://images.metahub.space/poster/medium/tt32221490/img",
         "posterShape": "poster"
       },
       {
@@ -590,6 +582,14 @@
       }
     ],
     "hidden-gems": [
+      {
+        "id": "tt13460398",
+        "type": "movie",
+        "name": "Fixation",
+        "path": "/movies/mb3nipsc",
+        "poster": "https://images.metahub.space/poster/medium/tt13460398/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt10098420",
         "type": "movie",
@@ -901,17 +901,17 @@
         "path": "/movies/mq6tasmb",
         "poster": "https://images.metahub.space/poster/medium/tt10377864/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt38793125",
-        "type": "movie",
-        "name": "Collision Course",
-        "path": "/movies/mrz67hfi",
-        "poster": "https://images.metahub.space/poster/medium/tt38793125/img",
-        "posterShape": "poster"
       }
     ],
     "new-shows-seasons": [
+      {
+        "id": "tt40476444",
+        "type": "series",
+        "name": "Garfield",
+        "path": "/shows/stha5s6a",
+        "poster": "https://images.metahub.space/poster/medium/tt40476444/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt31614143",
         "type": "series",
@@ -1223,25 +1223,9 @@
         "path": "/shows/sa66f9c4",
         "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt16358384",
-        "type": "series",
-        "name": "Tulsa King",
-        "path": "/shows/s3ntfx85",
-        "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
-        "posterShape": "poster"
       }
     ],
     "upcoming-shows": [
-      {
-        "id": "tt40476444",
-        "type": "series",
-        "name": "Garfield",
-        "path": "/shows/stha5s6a",
-        "poster": "https://images.metahub.space/poster/medium/tt40476444/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt44230388",
         "type": "series",
@@ -1315,6 +1299,14 @@
         "posterShape": "poster"
       },
       {
+        "id": "tt36842987",
+        "type": "series",
+        "name": "The Wanted Man",
+        "path": "/shows/s21jrd0l",
+        "poster": "https://images.metahub.space/poster/medium/tt36842987/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt7587890",
         "type": "series",
         "name": "The Rookie",
@@ -1355,19 +1347,19 @@
         "posterShape": "poster"
       },
       {
-        "id": "tt33270279",
-        "type": "series",
-        "name": "The Spot",
-        "path": "/shows/sbgam53l",
-        "poster": "https://images.metahub.space/poster/medium/tt33270279/img",
-        "posterShape": "poster"
-      },
-      {
         "id": "tt16027074",
         "type": "series",
         "name": "Your Friendly Neighborhood Spider-Man",
         "path": "/shows/s2pzgiuj",
         "poster": "https://images.metahub.space/poster/medium/tt16027074/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt33270279",
+        "type": "series",
+        "name": "The Spot",
+        "path": "/shows/sbgam53l",
+        "poster": "https://images.metahub.space/poster/medium/tt33270279/img",
         "posterShape": "poster"
       },
       {
