@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:37:37.303Z",
+  "updatedAt": "2026-12-12T17:16:15.600Z",
   "catalogs": {
     "movies-now-online": [
       {
@@ -583,6 +583,14 @@
     ],
     "hidden-gems": [
       {
+        "id": "tt38973703",
+        "type": "movie",
+        "name": "Proxies",
+        "path": "/movies/m4sdhd10",
+        "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt13460398",
         "type": "movie",
         "name": "Fixation",
@@ -892,14 +900,6 @@
         "name": "April X",
         "path": "/movies/m08yodhx",
         "poster": "https://images.metahub.space/poster/medium/tt30850718/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt10377864",
-        "type": "movie",
-        "name": "Beware Boiúna",
-        "path": "/movies/mq6tasmb",
-        "poster": "https://images.metahub.space/poster/medium/tt10377864/img",
         "posterShape": "poster"
       }
     ],
