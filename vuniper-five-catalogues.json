@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:16:15.600Z",
+  "updatedAt": "2026-12-14T17:55:46.005Z",
   "catalogs": {
     "movies-now-online": [
       {
@@ -562,6 +562,14 @@
         "name": "Imposters",
         "path": "/movies/mit9mera",
         "poster": "https://images.metahub.space/poster/medium/tt37340919/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt9219630",
+        "type": "movie",
+        "name": "November 1963",
+        "path": "/movies/mcl517cb",
+        "poster": "https://images.metahub.space/poster/medium/tt9219630/img",
         "posterShape": "poster"
       },
       {
