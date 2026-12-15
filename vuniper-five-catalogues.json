@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-14T17:55:46.005Z",
+  "updatedAt": "2026-12-15T22:03:05.390Z",
   "catalogs": {
     "movies-now-online": [
+      {
+        "id": "tt34385689",
+        "type": "movie",
+        "name": "Paper Tiger",
+        "path": "/movies/mexahmg6",
+        "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt34374553",
+        "type": "movie",
+        "name": "Victorian Psycho",
+        "path": "/movies/ms8jzigk",
+        "poster": "https://images.metahub.space/poster/medium/tt34374553/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt17055444",
+        "type": "movie",
+        "name": "Hershey",
+        "path": "/movies/m20dxug5",
+        "poster": "https://images.metahub.space/poster/medium/tt17055444/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt11995650",
+        "type": "movie",
+        "name": "I Play Rocky",
+        "path": "/movies/m8x39brc",
+        "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt13652154",
+        "type": "movie",
+        "name": "Mouse",
+        "path": "/movies/m6x4h0u3",
+        "poster": "https://images.metahub.space/poster/medium/tt13652154/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt36482679",
+        "type": "movie",
+        "name": "The Only Living Pickpocket in New York",
+        "path": "/movies/m9onr04s",
+        "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt37593192",
         "type": "movie",
@@ -273,105 +321,9 @@
         "path": "/movies/mt7muxwl",
         "poster": "https://images.metahub.space/poster/medium/tt14129116/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt38213251",
-        "type": "movie",
-        "name": "Heartland",
-        "path": "/movies/mguddz3e",
-        "poster": "https://images.metahub.space/poster/medium/tt38213251/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt15095848",
-        "type": "movie",
-        "name": "Being Heumann",
-        "path": "/movies/mx1mfu05",
-        "poster": "https://images.metahub.space/poster/medium/tt15095848/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt37675123",
-        "type": "movie",
-        "name": "Allen",
-        "path": "/movies/m459o06z",
-        "poster": "https://images.metahub.space/poster/medium/tt37675123/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt36789083",
-        "type": "movie",
-        "name": "Atonement",
-        "path": "/movies/mm1l7ntc",
-        "poster": "https://images.metahub.space/poster/medium/tt36789083/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt39149197",
-        "type": "movie",
-        "name": "Ha-chan, Shake Your Booty!",
-        "path": "/movies/m64bmvvm",
-        "poster": "https://images.metahub.space/poster/medium/tt39149197/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt7526136",
-        "type": "movie",
-        "name": "Heart of the Beast",
-        "path": "/movies/me0n8ail",
-        "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
-        "posterShape": "poster"
       }
     ],
     "streaming-soon": [
-      {
-        "id": "tt13652154",
-        "type": "movie",
-        "name": "Mouse",
-        "path": "/movies/m6x4h0u3",
-        "poster": "https://images.metahub.space/poster/medium/tt13652154/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt36482679",
-        "type": "movie",
-        "name": "The Only Living Pickpocket in New York",
-        "path": "/movies/m9onr04s",
-        "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt34374553",
-        "type": "movie",
-        "name": "Victorian Psycho",
-        "path": "/movies/ms8jzigk",
-        "poster": "https://images.metahub.space/poster/medium/tt34374553/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt38807532",
-        "type": "movie",
-        "name": "Batman Knightfall Part 2: Knightquest",
-        "path": "/movies/m1jj9hjc",
-        "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt17055444",
-        "type": "movie",
-        "name": "Hershey",
-        "path": "/movies/m20dxug5",
-        "poster": "https://images.metahub.space/poster/medium/tt17055444/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt11995650",
-        "type": "movie",
-        "name": "I Play Rocky",
-        "path": "/movies/m8x39brc",
-        "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt38884617",
         "type": "movie",
@@ -418,14 +370,6 @@
         "name": "The Cat in the Hat",
         "path": "/movies/mgnnc6ic",
         "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt34385689",
-        "type": "movie",
-        "name": "Paper Tiger",
-        "path": "/movies/mexahmg6",
-        "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
         "posterShape": "poster"
       },
       {
@@ -581,6 +525,14 @@
         "posterShape": "poster"
       },
       {
+        "id": "tt9077514",
+        "type": "movie",
+        "name": "Narnia: The Magician's Nephew",
+        "path": "/movies/m5uift6y",
+        "poster": "https://images.metahub.space/poster/medium/tt9077514/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt0472429",
         "type": "movie",
         "name": "Voltron",
@@ -590,6 +542,14 @@
       }
     ],
     "hidden-gems": [
+      {
+        "id": "tt38807532",
+        "type": "movie",
+        "name": "Batman Knightfall Part 2: Knightquest",
+        "path": "/movies/m1jj9hjc",
+        "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt38973703",
         "type": "movie",
@@ -901,17 +861,17 @@
         "path": "/movies/m4wrysnl",
         "poster": "https://images.metahub.space/poster/medium/tt18398986/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt30850718",
-        "type": "movie",
-        "name": "April X",
-        "path": "/movies/m08yodhx",
-        "poster": "https://images.metahub.space/poster/medium/tt30850718/img",
-        "posterShape": "poster"
       }
     ],
     "new-shows-seasons": [
+      {
+        "id": "tt44230388",
+        "type": "series",
+        "name": "Sunshine Girls",
+        "path": "/shows/sdxvz2xm",
+        "poster": "https://images.metahub.space/poster/medium/tt44230388/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt40476444",
         "type": "series",
@@ -1223,25 +1183,9 @@
         "path": "/shows/supbkf6x",
         "poster": "https://images.metahub.space/poster/medium/tt21952924/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt12590266",
-        "type": "series",
-        "name": "Cyberpunk: Edgerunners",
-        "path": "/shows/sa66f9c4",
-        "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
-        "posterShape": "poster"
       }
     ],
     "upcoming-shows": [
-      {
-        "id": "tt44230388",
-        "type": "series",
-        "name": "Sunshine Girls",
-        "path": "/shows/sdxvz2xm",
-        "poster": "https://images.metahub.space/poster/medium/tt44230388/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt36881756",
         "type": "series",
