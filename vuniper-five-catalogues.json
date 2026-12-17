@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-15T22:03:05.390Z",
+  "updatedAt": "2026-12-17T08:48:07.725Z",
   "catalogs": {
     "movies-now-online": [
+      {
+        "id": "tt38884617",
+        "type": "movie",
+        "name": "Give Me Some Sugah",
+        "path": "/movies/mm1cxpib",
+        "poster": "https://images.metahub.space/poster/medium/tt38884617/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt34385689",
         "type": "movie",
@@ -313,25 +321,9 @@
         "path": "/movies/mmv626z2",
         "poster": "https://images.metahub.space/poster/medium/tt29256561/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt14129116",
-        "type": "movie",
-        "name": "A Talent for Murder",
-        "path": "/movies/mt7muxwl",
-        "poster": "https://images.metahub.space/poster/medium/tt14129116/img",
-        "posterShape": "poster"
       }
     ],
     "streaming-soon": [
-      {
-        "id": "tt38884617",
-        "type": "movie",
-        "name": "Give Me Some Sugah",
-        "path": "/movies/mm1cxpib",
-        "poster": "https://images.metahub.space/poster/medium/tt38884617/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt18270542",
         "type": "movie",
@@ -453,6 +445,14 @@
         "posterShape": "poster"
       },
       {
+        "id": "tt27725750",
+        "type": "movie",
+        "name": "Eternal Return",
+        "path": "/movies/mwsn93fa",
+        "poster": "https://images.metahub.space/poster/medium/tt27725750/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt15768836",
         "type": "movie",
         "name": "The Caged",
@@ -542,6 +542,14 @@
       }
     ],
     "hidden-gems": [
+      {
+        "id": "tt27988879",
+        "type": "movie",
+        "name": "Ramayana: Rise of a Legend",
+        "path": "/movies/mk50v0p6",
+        "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt38807532",
         "type": "movie",
@@ -853,17 +861,17 @@
         "path": "/movies/mvgazp1z",
         "poster": "https://images.metahub.space/poster/medium/tt13173962/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt18398986",
-        "type": "movie",
-        "name": "Without Blood",
-        "path": "/movies/m4wrysnl",
-        "poster": "https://images.metahub.space/poster/medium/tt18398986/img",
-        "posterShape": "poster"
       }
     ],
     "new-shows-seasons": [
+      {
+        "id": "tt36881756",
+        "type": "series",
+        "name": "Ted: The Animated Series",
+        "path": "/shows/s7crx9yl",
+        "poster": "https://images.metahub.space/poster/medium/tt36881756/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt44230388",
         "type": "series",
@@ -1175,25 +1183,9 @@
         "path": "/shows/sce43ot5",
         "poster": "https://images.metahub.space/poster/medium/tt11743610/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt21952924",
-        "type": "series",
-        "name": "Phony",
-        "path": "/shows/supbkf6x",
-        "poster": "https://images.metahub.space/poster/medium/tt21952924/img",
-        "posterShape": "poster"
       }
     ],
     "upcoming-shows": [
-      {
-        "id": "tt36881756",
-        "type": "series",
-        "name": "Ted: The Animated Series",
-        "path": "/shows/s7crx9yl",
-        "poster": "https://images.metahub.space/poster/medium/tt36881756/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt37196475",
         "type": "series",
