@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-17T08:48:07.725Z",
+  "updatedAt": "2026-12-18T08:42:56.204Z",
   "catalogs": {
     "movies-now-online": [
+      {
+        "id": "tt18270542",
+        "type": "movie",
+        "name": "Ray Gunn",
+        "path": "/movies/mxx15v1j",
+        "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt30057115",
+        "type": "movie",
+        "name": "Killing Castro",
+        "path": "/movies/myyuhc1p",
+        "poster": "https://images.metahub.space/poster/medium/tt30057115/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32637236",
+        "type": "movie",
+        "name": "After the Silence",
+        "path": "/movies/mb5xevv8",
+        "poster": "https://images.metahub.space/poster/medium/tt32637236/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt38884617",
         "type": "movie",
@@ -297,65 +321,9 @@
         "path": "/movies/m3s6qb8c",
         "poster": "https://images.metahub.space/poster/medium/tt24818230/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt37020296",
-        "type": "movie",
-        "name": "Gentle Monster",
-        "path": "/movies/mun253ev",
-        "poster": "https://images.metahub.space/poster/medium/tt37020296/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt33764258",
-        "type": "movie",
-        "name": "The Odyssey",
-        "path": "/movies/mgcwioxx",
-        "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt29256561",
-        "type": "movie",
-        "name": "The Beast",
-        "path": "/movies/mmv626z2",
-        "poster": "https://images.metahub.space/poster/medium/tt29256561/img",
-        "posterShape": "poster"
       }
     ],
     "streaming-soon": [
-      {
-        "id": "tt18270542",
-        "type": "movie",
-        "name": "Ray Gunn",
-        "path": "/movies/mxx15v1j",
-        "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt35675558",
-        "type": "movie",
-        "name": "The Alice Paradox",
-        "path": "/movies/m24c3ush",
-        "poster": "https://images.metahub.space/poster/medium/tt35675558/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt32637236",
-        "type": "movie",
-        "name": "After the Silence",
-        "path": "/movies/mb5xevv8",
-        "poster": "https://images.metahub.space/poster/medium/tt32637236/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt30057115",
-        "type": "movie",
-        "name": "Killing Castro",
-        "path": "/movies/myyuhc1p",
-        "poster": "https://images.metahub.space/poster/medium/tt30057115/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt2321555",
         "type": "movie",
@@ -397,11 +365,27 @@
         "posterShape": "poster"
       },
       {
+        "id": "tt38686316",
+        "type": "movie",
+        "name": "Ghost Soldier",
+        "path": "/movies/mvh3rxc0",
+        "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt35233952",
         "type": "movie",
         "name": "Grotesqqque",
         "path": "/movies/m775vyrc",
         "poster": "https://images.metahub.space/poster/medium/tt35233952/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37304295",
+        "type": "movie",
+        "name": "Fatherland",
+        "path": "/movies/mm9aiih6",
+        "poster": "https://images.metahub.space/poster/medium/tt37304295/img",
         "posterShape": "poster"
       },
       {
@@ -453,6 +437,14 @@
         "posterShape": "poster"
       },
       {
+        "id": "tt32432428",
+        "type": "movie",
+        "name": "Violent Night 2",
+        "path": "/movies/mtsv4dq5",
+        "poster": "https://images.metahub.space/poster/medium/tt32432428/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt15768836",
         "type": "movie",
         "name": "The Caged",
@@ -501,6 +493,14 @@
         "posterShape": "poster"
       },
       {
+        "id": "tt35952345",
+        "type": "movie",
+        "name": "Relentless",
+        "path": "/movies/mr91zujt",
+        "poster": "https://images.metahub.space/poster/medium/tt35952345/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt37340919",
         "type": "movie",
         "name": "Imposters",
@@ -542,6 +542,14 @@
       }
     ],
     "hidden-gems": [
+      {
+        "id": "tt35675558",
+        "type": "movie",
+        "name": "The Alice Paradox",
+        "path": "/movies/m24c3ush",
+        "poster": "https://images.metahub.space/poster/medium/tt35675558/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt27988879",
         "type": "movie",
@@ -853,17 +861,17 @@
         "path": "/movies/mm1qkf3a",
         "poster": "https://images.metahub.space/poster/medium/tt27739255/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt13173962",
-        "type": "movie",
-        "name": "Orion",
-        "path": "/movies/mvgazp1z",
-        "poster": "https://images.metahub.space/poster/medium/tt13173962/img",
-        "posterShape": "poster"
       }
     ],
     "new-shows-seasons": [
+      {
+        "id": "tt37196475",
+        "type": "series",
+        "name": "Frisco King",
+        "path": "/shows/stibf1l1",
+        "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt36881756",
         "type": "series",
@@ -1175,25 +1183,9 @@
         "path": "/shows/s7l9khhl",
         "poster": "https://images.metahub.space/poster/medium/tt32063263/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt11743610",
-        "type": "series",
-        "name": "The Terminal List",
-        "path": "/shows/sce43ot5",
-        "poster": "https://images.metahub.space/poster/medium/tt11743610/img",
-        "posterShape": "poster"
       }
     ],
     "upcoming-shows": [
-      {
-        "id": "tt37196475",
-        "type": "series",
-        "name": "Frisco King",
-        "path": "/shows/stibf1l1",
-        "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt8962124",
         "type": "series",
