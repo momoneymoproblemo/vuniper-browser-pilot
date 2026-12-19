@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:42:56.204Z",
+  "updatedAt": "2026-12-19T08:27:08.048Z",
   "catalogs": {
     "movies-now-online": [
       {
@@ -543,6 +543,14 @@
     ],
     "hidden-gems": [
       {
+        "id": "tt39480279",
+        "type": "movie",
+        "name": "The Watcher",
+        "path": "/movies/m4sgfx9l",
+        "poster": "https://images.metahub.space/poster/medium/tt39480279/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt35675558",
         "type": "movie",
         "name": "The Alice Paradox",
@@ -852,14 +860,6 @@
         "name": "Queen at Sea",
         "path": "/movies/m6dhbvzx",
         "poster": "https://images.metahub.space/poster/medium/tt27541205/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt27739255",
-        "type": "movie",
-        "name": "Charlie Harper",
-        "path": "/movies/mm1qkf3a",
-        "poster": "https://images.metahub.space/poster/medium/tt27739255/img",
         "posterShape": "poster"
       }
     ],
