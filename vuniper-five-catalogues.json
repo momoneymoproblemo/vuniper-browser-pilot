@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:27:08.048Z",
+  "updatedAt": "2026-12-20T08:41:10.945Z",
   "catalogs": {
     "movies-now-online": [
       {
@@ -365,6 +365,14 @@
         "posterShape": "poster"
       },
       {
+        "id": "tt32359586",
+        "type": "movie",
+        "name": "The Unknown",
+        "path": "/movies/mlo64ko2",
+        "poster": "https://images.metahub.space/poster/medium/tt32359586/img",
+        "posterShape": "poster"
+      },
+      {
         "id": "tt38686316",
         "type": "movie",
         "name": "Ghost Soldier",
@@ -564,6 +572,14 @@
         "name": "Ramayana: Rise of a Legend",
         "path": "/movies/mk50v0p6",
         "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32332334",
+        "type": "movie",
+        "name": "Forge",
+        "path": "/movies/m0dkufx0",
+        "poster": "https://images.metahub.space/poster/medium/tt32332334/img",
         "posterShape": "poster"
       },
       {
@@ -852,14 +868,6 @@
         "name": "The 12 Dates of Christmas",
         "path": "/movies/m4xzs1yj",
         "poster": "https://images.metahub.space/poster/medium/tt39219651/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt27541205",
-        "type": "movie",
-        "name": "Queen at Sea",
-        "path": "/movies/m6dhbvzx",
-        "poster": "https://images.metahub.space/poster/medium/tt27541205/img",
         "posterShape": "poster"
       }
     ],
