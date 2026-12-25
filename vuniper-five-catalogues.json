@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-20T08:41:10.945Z",
+  "updatedAt": "2026-12-25T09:25:45.822Z",
   "catalogs": {
     "movies-now-online": [
+      {
+        "id": "tt36408401",
+        "type": "movie",
+        "name": "The Further Mis-Adventures of Cliff Booth",
+        "path": "/movies/mr26pa74",
+        "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38058097",
+        "type": "movie",
+        "name": "Club Kid",
+        "path": "/movies/m9rj1k1t",
+        "poster": "https://images.metahub.space/poster/medium/tt38058097/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt2321555",
+        "type": "movie",
+        "name": "The Cat in the Hat",
+        "path": "/movies/mgnnc6ic",
+        "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt31179962",
+        "type": "movie",
+        "name": "Jimmy",
+        "path": "/movies/manne87b",
+        "poster": "https://images.metahub.space/poster/medium/tt31179962/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt18270542",
         "type": "movie",
@@ -289,87 +321,23 @@
         "path": "/movies/mvoby5ff",
         "poster": "https://images.metahub.space/poster/medium/tt38258118/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt14413964",
-        "type": "movie",
-        "name": "Steps",
-        "path": "/movies/mn1f9r12",
-        "poster": "https://images.metahub.space/poster/medium/tt14413964/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt40210362",
-        "type": "movie",
-        "name": "The Last Temptation of Becky",
-        "path": "/movies/mpwss6vq",
-        "poster": "https://images.metahub.space/poster/medium/tt40210362/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt36298555",
-        "type": "movie",
-        "name": "Bird in Hand",
-        "path": "/movies/metndwif",
-        "poster": "https://images.metahub.space/poster/medium/tt36298555/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt24818230",
-        "type": "movie",
-        "name": "Madden",
-        "path": "/movies/m3s6qb8c",
-        "poster": "https://images.metahub.space/poster/medium/tt24818230/img",
-        "posterShape": "poster"
       }
     ],
     "streaming-soon": [
-      {
-        "id": "tt2321555",
-        "type": "movie",
-        "name": "The Cat in the Hat",
-        "path": "/movies/mgnnc6ic",
-        "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt38058097",
-        "type": "movie",
-        "name": "Club Kid",
-        "path": "/movies/m9rj1k1t",
-        "poster": "https://images.metahub.space/poster/medium/tt38058097/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt31179962",
-        "type": "movie",
-        "name": "Jimmy",
-        "path": "/movies/manne87b",
-        "poster": "https://images.metahub.space/poster/medium/tt31179962/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt37371373",
-        "type": "movie",
-        "name": "The Vile",
-        "path": "/movies/mj0jybli",
-        "poster": "https://images.metahub.space/poster/medium/tt37371373/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt36408401",
-        "type": "movie",
-        "name": "The Further Mis-Adventures of Cliff Booth",
-        "path": "/movies/mr26pa74",
-        "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt32359586",
         "type": "movie",
         "name": "The Unknown",
         "path": "/movies/mlo64ko2",
         "poster": "https://images.metahub.space/poster/medium/tt32359586/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt39196981",
+        "type": "movie",
+        "name": "Chronovisor",
+        "path": "/movies/mgwb1twi",
+        "poster": "https://images.metahub.space/poster/medium/tt39196981/img",
         "posterShape": "poster"
       },
       {
@@ -450,6 +418,14 @@
         "name": "Violent Night 2",
         "path": "/movies/mtsv4dq5",
         "poster": "https://images.metahub.space/poster/medium/tt32432428/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt29634374",
+        "type": "movie",
+        "name": "Above the Below",
+        "path": "/movies/m0h85xzf",
+        "poster": "https://images.metahub.space/poster/medium/tt29634374/img",
         "posterShape": "poster"
       },
       {
@@ -550,6 +526,14 @@
       }
     ],
     "hidden-gems": [
+      {
+        "id": "tt37371373",
+        "type": "movie",
+        "name": "The Vile",
+        "path": "/movies/mj0jybli",
+        "poster": "https://images.metahub.space/poster/medium/tt37371373/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt39480279",
         "type": "movie",
@@ -860,14 +844,6 @@
         "name": "Merry Christmas Aubrey Flint",
         "path": "/movies/mwiubdty",
         "poster": "https://images.metahub.space/poster/medium/tt19499670/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt39219651",
-        "type": "movie",
-        "name": "The 12 Dates of Christmas",
-        "path": "/movies/m4xzs1yj",
-        "poster": "https://images.metahub.space/poster/medium/tt39219651/img",
         "posterShape": "poster"
       }
     ],
@@ -1194,14 +1170,6 @@
       }
     ],
     "upcoming-shows": [
-      {
-        "id": "tt8962124",
-        "type": "series",
-        "name": "Emily in Paris",
-        "path": "/shows/suqz6l8g",
-        "poster": "https://images.metahub.space/poster/medium/tt8962124/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt13918446",
         "type": "series",
