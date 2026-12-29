@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:35:44.236Z",
+  "updatedAt": "2026-12-29T22:37:17.958Z",
   "catalogs": {
     "movies-now-online": [
       {
@@ -325,43 +325,11 @@
     ],
     "streaming-soon": [
       {
-        "id": "tt32359586",
-        "type": "movie",
-        "name": "The Unknown",
-        "path": "/movies/mlo64ko2",
-        "poster": "https://images.metahub.space/poster/medium/tt32359586/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt39196981",
-        "type": "movie",
-        "name": "Chronovisor",
-        "path": "/movies/mgwb1twi",
-        "poster": "https://images.metahub.space/poster/medium/tt39196981/img",
-        "posterShape": "poster"
-      },
-      {
         "id": "tt38686316",
         "type": "movie",
         "name": "Ghost Soldier",
         "path": "/movies/mvh3rxc0",
         "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt35233952",
-        "type": "movie",
-        "name": "Grotesqqque",
-        "path": "/movies/m775vyrc",
-        "poster": "https://images.metahub.space/poster/medium/tt35233952/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt37304295",
-        "type": "movie",
-        "name": "Fatherland",
-        "path": "/movies/mm9aiih6",
-        "poster": "https://images.metahub.space/poster/medium/tt37304295/img",
         "posterShape": "poster"
       },
       {
