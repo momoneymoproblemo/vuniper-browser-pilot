@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-25T09:25:45.822Z",
+  "updatedAt": "2026-12-29T22:35:44.236Z",
   "catalogs": {
     "movies-now-online": [
+      {
+        "id": "tt35233952",
+        "type": "movie",
+        "name": "Grotesqqque",
+        "path": "/movies/m775vyrc",
+        "poster": "https://images.metahub.space/poster/medium/tt35233952/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32359586",
+        "type": "movie",
+        "name": "The Unknown",
+        "path": "/movies/mlo64ko2",
+        "poster": "https://images.metahub.space/poster/medium/tt32359586/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt36408401",
         "type": "movie",
@@ -305,22 +321,6 @@
         "path": "/movies/mpe2n7m4",
         "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt35410859",
-        "type": "movie",
-        "name": "Fjord",
-        "path": "/movies/m0y7i4as",
-        "poster": "https://images.metahub.space/poster/medium/tt35410859/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt38258118",
-        "type": "movie",
-        "name": "Best Pancakes in the County",
-        "path": "/movies/mvoby5ff",
-        "poster": "https://images.metahub.space/poster/medium/tt38258118/img",
-        "posterShape": "poster"
       }
     ],
     "streaming-soon": [
@@ -526,6 +526,30 @@
       }
     ],
     "hidden-gems": [
+      {
+        "id": "tt35939341",
+        "type": "movie",
+        "name": "Split Rock",
+        "path": "/movies/mhtxvacv",
+        "poster": "https://images.metahub.space/poster/medium/tt35939341/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt37304295",
+        "type": "movie",
+        "name": "Fatherland",
+        "path": "/movies/mm9aiih6",
+        "poster": "https://images.metahub.space/poster/medium/tt37304295/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt39196981",
+        "type": "movie",
+        "name": "Chronovisor",
+        "path": "/movies/mgwb1twi",
+        "poster": "https://images.metahub.space/poster/medium/tt39196981/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt37371373",
         "type": "movie",
@@ -821,33 +845,25 @@
         "path": "/movies/mxm7s0jo",
         "poster": "https://images.metahub.space/poster/medium/tt39453578/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt36870725",
-        "type": "movie",
-        "name": "Terrestrial",
-        "path": "/movies/m997538f",
-        "poster": "https://images.metahub.space/poster/medium/tt36870725/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt37694048",
-        "type": "movie",
-        "name": "New Group",
-        "path": "/movies/mrfcbued",
-        "poster": "https://images.metahub.space/poster/medium/tt37694048/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt19499670",
-        "type": "movie",
-        "name": "Merry Christmas Aubrey Flint",
-        "path": "/movies/mwiubdty",
-        "poster": "https://images.metahub.space/poster/medium/tt19499670/img",
-        "posterShape": "poster"
       }
     ],
     "new-shows-seasons": [
+      {
+        "id": "tt13918446",
+        "type": "series",
+        "name": "Harry Potter",
+        "path": "/shows/si0au9u8",
+        "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt8962124",
+        "type": "series",
+        "name": "Emily in Paris",
+        "path": "/shows/suqz6l8g",
+        "poster": "https://images.metahub.space/poster/medium/tt8962124/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt37196475",
         "type": "series",
@@ -1151,33 +1167,9 @@
         "path": "/shows/s1l7tkat",
         "poster": "https://images.metahub.space/poster/medium/tt2531336/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt26933824",
-        "type": "series",
-        "name": "Nobody Wants This",
-        "path": "/shows/snc3nviu",
-        "poster": "https://images.metahub.space/poster/medium/tt26933824/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt32063263",
-        "type": "series",
-        "name": "The Forsytes",
-        "path": "/shows/s7l9khhl",
-        "poster": "https://images.metahub.space/poster/medium/tt32063263/img",
-        "posterShape": "poster"
       }
     ],
     "upcoming-shows": [
-      {
-        "id": "tt13918446",
-        "type": "series",
-        "name": "Harry Potter",
-        "path": "/shows/si0au9u8",
-        "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt15428778",
         "type": "series",
