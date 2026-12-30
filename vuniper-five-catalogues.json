@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-29T22:37:17.958Z",
+  "updatedAt": "2026-12-30T02:13:08.355Z",
   "catalogs": {
     "movies-now-online": [
+      {
+        "id": "tt31450459",
+        "type": "movie",
+        "name": "Digger",
+        "path": "/movies/mvvszant",
+        "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38773219",
+        "type": "movie",
+        "name": "Ebenezer: A Christmas Carol",
+        "path": "/movies/mn9tz8h1",
+        "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt34966140",
+        "type": "movie",
+        "name": "Focker In-Law",
+        "path": "/movies/mz3leffs",
+        "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt32558705",
+        "type": "movie",
+        "name": "The Hunger Games: Sunrise on the Reaping",
+        "path": "/movies/mvwsdgou",
+        "poster": "https://images.metahub.space/poster/medium/tt32558705/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt38686316",
+        "type": "movie",
+        "name": "Ghost Soldier",
+        "path": "/movies/mvh3rxc0",
+        "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
+        "posterShape": "poster"
+      },
+      {
+        "id": "tt27725750",
+        "type": "movie",
+        "name": "Eternal Return",
+        "path": "/movies/mwsn93fa",
+        "poster": "https://images.metahub.space/poster/medium/tt27725750/img",
+        "posterShape": "poster"
+      },
       {
         "id": "tt35233952",
         "type": "movie",
@@ -273,111 +321,15 @@
         "path": "/movies/m0zusclx",
         "poster": "https://images.metahub.space/poster/medium/tt37267166/img",
         "posterShape": "poster"
-      },
-      {
-        "id": "tt36413910",
-        "type": "movie",
-        "name": "The Mosquito Bowl",
-        "path": "/movies/mlllquxv",
-        "poster": "https://images.metahub.space/poster/medium/tt36413910/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt32213169",
-        "type": "movie",
-        "name": "Way of the Warrior Kid",
-        "path": "/movies/myvmu4lq",
-        "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt45368240",
-        "type": "movie",
-        "name": "You Can See Everything",
-        "path": "/movies/mukpgwcm",
-        "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt37510326",
-        "type": "movie",
-        "name": "The Social Reckoning",
-        "path": "/movies/mpoyos4j",
-        "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt9213874",
-        "type": "movie",
-        "name": "Breeder",
-        "path": "/movies/m11y6abb",
-        "poster": "https://images.metahub.space/poster/medium/tt9213874/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt29611136",
-        "type": "movie",
-        "name": "Wicker",
-        "path": "/movies/mpe2n7m4",
-        "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-        "posterShape": "poster"
       }
     ],
     "streaming-soon": [
-      {
-        "id": "tt38686316",
-        "type": "movie",
-        "name": "Ghost Soldier",
-        "path": "/movies/mvh3rxc0",
-        "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt32558705",
-        "type": "movie",
-        "name": "The Hunger Games: Sunrise on the Reaping",
-        "path": "/movies/mvwsdgou",
-        "poster": "https://images.metahub.space/poster/medium/tt32558705/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt38773219",
-        "type": "movie",
-        "name": "Ebenezer: A Christmas Carol",
-        "path": "/movies/mn9tz8h1",
-        "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt31450459",
-        "type": "movie",
-        "name": "Digger",
-        "path": "/movies/mvvszant",
-        "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt34966140",
-        "type": "movie",
-        "name": "Focker In-Law",
-        "path": "/movies/mz3leffs",
-        "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
-        "posterShape": "poster"
-      },
       {
         "id": "tt32221490",
         "type": "movie",
         "name": "Blockhead",
         "path": "/movies/mryv4cls",
         "poster": "https://images.metahub.space/poster/medium/tt32221490/img",
-        "posterShape": "poster"
-      },
-      {
-        "id": "tt27725750",
-        "type": "movie",
-        "name": "Eternal Return",
-        "path": "/movies/mwsn93fa",
-        "poster": "https://images.metahub.space/poster/medium/tt27725750/img",
         "posterShape": "poster"
       },
       {
